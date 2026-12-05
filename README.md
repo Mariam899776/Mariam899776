@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A0F26,100:8B1E3F&height=210&section=header&text=Mariam%20Shebl&fontSize=54&fontColor=F2D6DF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Computer%20Science%2C%20class%20of%202027&descAlignY=60&descSize=16" width="100%" alt="Mariam Shebl" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6E1430,100:8B1E3F&height=200&text=Mariam%20Shebl&fontSize=52&fontColor=F7F1EC&fontAlignY=42&desc=Full-stack%20developer%20%C2%B7%20Computer%20Science%2C%20class%20of%202027&descAlignY=64&descSize=16" width="100%" alt="Mariam Shebl" />
 
 <br/>
 
@@ -122,4 +122,4 @@ Short links with click analytics that never store an IP, plus bot filtering and 
 Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E3F,100:5A0F26&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=8B1E3F&height=110&section=footer" width="100%" alt="" />
