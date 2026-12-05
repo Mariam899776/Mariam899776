@@ -21,7 +21,7 @@ I build full-stack applications end to end: the front end, the API behind it, th
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/20-bar-work.png" height="38" alt="What I work with" />
+<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/1-bar-toolbox.png" height="38" alt="Toolbox" />
 
 </div>
 
@@ -43,12 +43,12 @@ I build full-stack applications end to end: the front end, the API behind it, th
   <tr>
     <th align="left" width="58%">Project</th>
     <th align="left" width="27%">Stack</th>
-    <th align="center" width="15%">Live</th>
+    <th align="center" width="15%">Demo</th>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/19-mini-react.png" width="20" alt="" /> <a href="https://github.com/Mariam899776/cinema-booking-system"><b>Cinema Booking System</b></a><br/><sub>Seat map that refuses double-booking, snack ordering and accounts.</sub></td>
     <td><sub>React · FastAPI · PostgreSQL</sub></td>
-    <td align="center"><sub>code</sub></td>
+    <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/20-mini-express.png" width="20" alt="" /> <a href="https://github.com/Mariam899776/appointment-booking-system"><b>Maw3id · Booking</b></a><br/><sub>Arabic-first booking for clinics and salons, plus an admin dashboard.</sub></td>
@@ -63,17 +63,17 @@ I build full-stack applications end to end: the front end, the API behind it, th
   <tr>
     <td><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/22-mini-kubernetes.png" width="20" alt="" /> <a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><b>E-commerce on K8s</b></a><br/><sub>Catalog, cart, orders and payments as four services, released by ArgoCD.</sub></td>
     <td><sub>Docker · Kubernetes · ArgoCD</sub></td>
-    <td align="center"><sub>code</sub></td>
+    <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/23-mini-websockets.png" width="20" alt="" /> <a href="https://github.com/Mariam899776/realtime-chat-app"><b>Pulse · Chat</b></a><br/><sub>Rooms, presence and typing over WebSockets, with a live admin page.</sub></td>
     <td><sub>Node.js · WebSockets · SQLite</sub></td>
-    <td align="center"><sub>code</sub></td>
+    <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/24-mini-fastapi.png" width="20" alt="" /> <a href="https://github.com/Mariam899776/url-shortener-analytics"><b>Trimly · Analytics</b></a><br/><sub>Short links with click analytics that never store an IP.</sub></td>
     <td><sub>FastAPI · PostgreSQL</sub></td>
-    <td align="center"><sub>code</sub></td>
+    <td align="center"><sub>-</sub></td>
   </tr>
 </table>
 
