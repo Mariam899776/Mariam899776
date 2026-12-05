@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,100:8B1E3F&height=210&section=header&text=Mariam%20Shebl&fontSize=54&fontColor=F2D6DF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Computer%20Science%2C%20class%20of%202027&descAlignY=60&descSize=16" width="100%" alt="Mariam Shebl" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A0F26,100:8B1E3F&height=210&section=header&text=Mariam%20Shebl&fontSize=54&fontColor=F2D6DF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Computer%20Science%2C%20class%20of%202027&descAlignY=60&descSize=16" width="100%" alt="Mariam Shebl" />
 
 <br/>
 
@@ -12,8 +12,11 @@
 
 <p align="center">
 Final-year computer science student in Egypt, graduating in 2027.<br/>
-I build full-stack applications end to end: a React front end, the API behind it, the database underneath, and the container it ships in.<br/>
-A lot of my work is Arabic-first, so right-to-left interfaces are something I design for rather than patch on later.
+I build full-stack applications end to end: the front end, the API behind it, the database, and the container it ships in.
+</p>
+
+<p align="center">
+<sub>Much of my work is Arabic-first, so right-to-left is a design decision, not a patch.</sub>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=34&text=What%20I%20work%20with&fontSize=17&fontColor=F7F1EC&fontAlignY=62" width="100%" alt="What I work with" />
@@ -119,4 +122,4 @@ Short links with click analytics that never store an IP, plus bot filtering and 
 Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E3F,100:0D0D0D&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E3F,100:5A0F26&height=110&section=footer" width="100%" alt="" />
