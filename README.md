@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://mariam899776.github.io/"><img src="https://img.shields.io/badge/Portfolio-mariam899776.github.io-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://img.shields.io/badge/LinkedIn-mariam-shebll278-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://img.shields.io/badge/LinkedIn-mariam--shebll278-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Based%20in-Egypt-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="Based in Egypt" />
 
 </div>
