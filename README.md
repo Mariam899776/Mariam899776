@@ -1,35 +1,122 @@
-# Hi, I'm Mariam Shebl
+<div align="center">
 
-Final-year computer science student in Egypt, graduating 2027. I build things end to end: React front-ends, Python and Node.js back-ends, and the databases behind them.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,100:8B1E3F&height=210&section=header&text=Mariam%20Shebl&fontSize=54&fontColor=F2D6DF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Computer%20Science%2C%20class%20of%202027&descAlignY=60&descSize=16" width="100%" alt="Mariam Shebl" />
 
-## What I work with
+<br/>
 
-**Front-end:** React, Vite, responsive CSS, Arabic RTL interfaces
-**Back-end:** Node.js (Express), Python (FastAPI), REST APIs, WebSockets
-**Data:** PostgreSQL, SQLite
-**Infra:** Docker, Kubernetes (KinD), ArgoCD (GitOps), GitHub Actions, Vercel
+<a href="https://mariam899776.github.io/"><img src="https://img.shields.io/badge/Portfolio-mariam899776.github.io-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://img.shields.io/badge/LinkedIn-mariam--shebll278-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="LinkedIn" /></a>
+<a href="https://github.com/Mariam899776"><img src="https://img.shields.io/badge/GitHub-Mariam899776-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="GitHub" /></a>
 
-## Selected projects
+</div>
 
-**[Cinema Booking System](https://github.com/Mariam899776/cinema-booking-system)**
-Full-stack cinema ticketing: React + FastAPI + PostgreSQL, an interactive seat map with double-booking protection, snack ordering and user accounts.
+<p align="center">
+Final-year computer science student in Egypt, graduating in 2027.<br/>
+I build full-stack applications end to end: a React front end, the API behind it, the database underneath, and the container it ships in.<br/>
+A lot of my work is Arabic-first, so right-to-left interfaces are something I design for rather than patch on later.
+</p>
 
-**[Maw3id — Appointment Booking](https://github.com/Mariam899776/appointment-booking-system)** · [Live demo](https://maw3id-five.vercel.app)
-Arabic RTL booking system for clinics and salons (React + Express + PostgreSQL): book without signing up, smart slot generation, protected admin dashboard, and an Arabic AI booking assistant.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=34&text=What%20I%20work%20with&fontSize=17&fontColor=F7F1EC&fontAlignY=62" width="100%" alt="What I work with" />
 
-**[AskDocs — PDF Question Answering](https://github.com/Mariam899776/pdf-question-answering)** · [Live demo](https://mariam899776.github.io/pdf-question-answering/)
-Upload a PDF, ask questions, get answers with page-level citations. The retrieval engine (BM25, confidence gating) is written from scratch and runs in the browser with no API key.
+<p align="center">
+<sub><b>FRONT END</b></sub><br/>
+<img src="https://img.shields.io/badge/React-8B1E3F?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Vite-8B1E3F?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/JavaScript-8B1E3F?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-8B1E3F?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS-8B1E3F?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+</p>
 
-**[E-commerce Microservices on Kubernetes](https://github.com/Mariam899776/ecommerce-microservices-kubernetes)**
-Catalog, cart, orders and payments as four independent services, containerized with Docker, deployed on Kubernetes (KinD) and managed by ArgoCD for GitOps.
+<p align="center">
+<sub><b>BACK END</b></sub><br/>
+<img src="https://img.shields.io/badge/Node.js-8B1E3F?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-8B1E3F?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/Python-8B1E3F?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-8B1E3F?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/WebSockets-8B1E3F?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+<img src="https://img.shields.io/badge/REST%20APIs-8B1E3F?style=flat-square&logo=swagger&logoColor=white" alt="REST APIs" />
+</p>
 
-**[Pulse — Real-time Chat](https://github.com/Mariam899776/realtime-chat-app)**
-Rooms, presence and typing indicators over WebSockets (Node.js + SQLite), with hashed session tokens, automatic reconnect and a live admin page.
+<p align="center">
+<sub><b>DATA &amp; INFRA</b></sub><br/>
+<img src="https://img.shields.io/badge/PostgreSQL-8B1E3F?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-8B1E3F?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Docker-8B1E3F?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-8B1E3F?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/ArgoCD-8B1E3F?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-8B1E3F?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Vercel-8B1E3F?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
-**[Trimly — URL Shortener with Analytics](https://github.com/Mariam899776/url-shortener-analytics)**
-FastAPI + PostgreSQL short links with privacy-friendly click analytics (no stored IPs), bot filtering and layered abuse protection.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=34&text=Selected%20projects&fontSize=17&fontColor=F7F1EC&fontAlignY=62" width="100%" alt="Selected projects" />
 
-## Where to find me
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-- Portfolio: [mariam899776.github.io](https://mariam899776.github.io/)
-- LinkedIn: [mariam-shebll278](https://www.linkedin.com/in/mariam-shebll278)
+<a href="https://github.com/Mariam899776/cinema-booking-system"><img src="https://img.shields.io/badge/Cinema%20Booking%20System-0D0D0D?style=for-the-badge&logo=react&logoColor=F2D6DF" alt="Cinema Booking System" /></a>
+
+Full-stack cinema ticketing: an interactive seat map that refuses to double-book, snack ordering, and user accounts.
+
+<sub>React · FastAPI · PostgreSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mariam899776/appointment-booking-system"><img src="https://img.shields.io/badge/Maw3id%20%C2%B7%20Booking-0D0D0D?style=for-the-badge&logo=react&logoColor=F2D6DF" alt="Maw3id" /></a>
+
+Arabic-first booking for clinics and salons: book without an account, smart slot generation, a protected admin dashboard, and an Arabic booking assistant.
+
+<sub>React · Express · PostgreSQL · <a href="https://maw3id-five.vercel.app">live demo</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mariam899776/pdf-question-answering"><img src="https://img.shields.io/badge/AskDocs%20%C2%B7%20PDF%20Q%26A-0D0D0D?style=for-the-badge&logo=javascript&logoColor=F2D6DF" alt="AskDocs" /></a>
+
+Upload a PDF, ask questions, get answers with page-level citations. The retrieval engine (BM25) runs in the browser, no API key.
+
+<sub>JavaScript · BM25 · <a href="https://mariam899776.github.io/pdf-question-answering/">live demo</a></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><img src="https://img.shields.io/badge/E--commerce%20on%20K8s-0D0D0D?style=for-the-badge&logo=kubernetes&logoColor=F2D6DF" alt="E-commerce microservices" /></a>
+
+Catalog, cart, orders and payments as four independent services, deployed on Kubernetes with ArgoCD doing the releases.
+
+<sub>Docker · Kubernetes · ArgoCD</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mariam899776/realtime-chat-app"><img src="https://img.shields.io/badge/Pulse%20%C2%B7%20Chat-0D0D0D?style=for-the-badge&logo=socketdotio&logoColor=F2D6DF" alt="Pulse" /></a>
+
+Rooms, presence and typing indicators over WebSockets, with hashed session tokens and a live admin page.
+
+<sub>Node.js · WebSockets · SQLite</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Mariam899776/url-shortener-analytics"><img src="https://img.shields.io/badge/Trimly%20%C2%B7%20Analytics-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=F2D6DF" alt="Trimly" /></a>
+
+Short links with click analytics that never store an IP, plus bot filtering and layered abuse protection.
+
+<sub>FastAPI · PostgreSQL</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=34&text=Find%20me&fontSize=17&fontColor=F7F1EC&fontAlignY=62" width="100%" alt="Find me" />
+
+<p align="center">
+Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E3F,100:0D0D0D&height=110&section=footer" width="100%" alt="" />
