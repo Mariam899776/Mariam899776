@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://mariam899776.github.io/"><img src="https://img.shields.io/badge/Portfolio-mariam899776.github.io-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://img.shields.io/badge/LinkedIn-mariam--shebll278-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="LinkedIn" /></a>
-<a href="https://github.com/Mariam899776"><img src="https://img.shields.io/badge/GitHub-Mariam899776-8B1E3F?style=for-the-badge&labelColor=0D0D0D" alt="GitHub" /></a>
+<a href="https://mariam899776.github.io/"><img src="https://img.shields.io/badge/Portfolio-mariam899776.github.io-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://img.shields.io/badge/LinkedIn-mariam-shebll278-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Based%20in-Egypt-8B1E3F?style=flat-square&labelColor=0D0D0D" alt="Based in Egypt" />
 
 </div>
 
@@ -122,4 +122,4 @@ Short links with click analytics that never store an IP, plus bot filtering and 
 Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=24" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6E1430,100:8B1E3F&height=44&text=Open%20to%20internships%20and%20junior%20roles%20for%202027&fontSize=15&fontColor=F7F1EC&fontAlignY=58" width="100%" alt="Open to internships and junior roles for 2027" />
