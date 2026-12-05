@@ -51,7 +51,7 @@ I build full-stack applications end to end: the front end, the API behind it, th
 
 </div>
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="58%">Project</th>
     <th align="left" width="27%">Stack</th>
