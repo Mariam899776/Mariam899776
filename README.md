@@ -17,39 +17,38 @@ I build full-stack applications end to end: the front end, the API behind it, th
 <sub>Much of my work is Arabic-first, so right-to-left is a design decision, not a patch.</sub>
 </p>
 
-<div align="center">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/20-bar-work.png" height="38" alt="What I work with" />
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="25%"><h2>17</h2><sub>public repositories</sub></td>
+    <td align="center" width="25%"><h2>6</h2><sub>featured projects</sub></td>
+    <td align="center" width="25%"><h2>16</h2><sub>tools in my toolbox</sub></td>
+    <td align="center" width="25%"><h2>2027</h2><sub>expected graduation</sub></td>
+  </tr>
+</table>
 
-</div>
-
-<p align="center"><sub><b>FRONT END</b></sub></p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/1-tech-react.png" width="88" alt="React" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/2-tech-vite.png" width="88" alt="Vite" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/3-tech-javascript.png" width="88" alt="JavaScript" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/4-tech-html5.png" width="88" alt="HTML5" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/5-tech-css.png" width="88" alt="CSS" />
-</p>
-
-<p align="center"><sub><b>BACK END</b></sub></p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/6-tech-nodejs.png" width="88" alt="Node.js" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/7-tech-express.png" width="88" alt="Express" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/8-tech-python.png" width="88" alt="Python" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/9-tech-fastapi.png" width="88" alt="FastAPI" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/10-tech-websockets.png" width="88" alt="WebSockets" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/11-tech-rest.png" width="88" alt="REST APIs" />
-</p>
-
-<p align="center"><sub><b>DATA &amp; INFRA</b></sub></p>
+## 🛠 Toolbox
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/12-tech-postgresql.png" width="88" alt="PostgreSQL" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/13-tech-sqlite.png" width="88" alt="SQLite" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/14-tech-docker.png" width="88" alt="Docker" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/15-tech-kubernetes.png" width="88" alt="Kubernetes" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/16-tech-argocd.png" width="88" alt="ArgoCD" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/17-tech-github-actions.png" width="88" alt="GitHub Actions" />&ensp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/18-tech-vercel.png" width="88" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css,nodejs,express,py,fastapi,postgres,sqlite,docker,kubernetes,argocd,githubactions,vercel&perline=6&theme=dark" alt="React, Vite, JavaScript, HTML5, CSS3, Node.js, Express, Python, FastAPI, PostgreSQL, SQLite, Docker, Kubernetes, ArgoCD, GitHub Actions, Vercel" />
 </p>
 
-<div align="center">
+<p align="center"><sub>Front end: React, Vite, JavaScript, HTML, CSS &nbsp;·&nbsp; Back end: Node.js, Express, Python, FastAPI, WebSockets, REST APIs<br/>Data and infra: PostgreSQL, SQLite, Docker, Kubernetes, ArgoCD, GitHub Actions, Vercel</sub></p>
+
+<details>
+<summary><b>🧭 Choose your path: what are you here for?</b></summary>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/25-bar-projects.png" height="38" alt="Featured Projects" />
+- **Hiring?** Start with the [portfolio](https://mariam899776.github.io/) and the Featured Projects below, then reach me on [LinkedIn](https://www.linkedin.com/in/mariam-shebll278).
+- **Curious how I build?** Every project below links to its code. The full-stack ones (Cinema Booking, Maw3id, Trimly) are the best place to start.
+- **Want to talk shop?** Send a note on [LinkedIn](https://www.linkedin.com/in/mariam-shebll278).
 
-</div>
+</details>
+
+## 🚀 Featured Projects
 
 <table width="100%">
   <tr>
@@ -89,14 +88,17 @@ I build full-stack applications end to end: the front end, the API behind it, th
   </tr>
 </table>
 
-<div align="center">
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/22-bar-find.png" height="38" alt="Find me" />
-
-</div>
+## 📬 Find me
 
 <p align="center">
 Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
 </p>
+
+<br/>
+
+<p align="center">
+<i>"Everyone knows that debugging is twice as hard as writing a program in the first place."</i><br/>
+<sub>Brian W. Kernighan</sub>
+</p>
+
+<p align="center"><b>Thanks for stopping by.</b> <a href="https://www.linkedin.com/in/mariam-shebll278">Say hello</a></p>
