@@ -122,4 +122,4 @@ Short links with click analytics that never store an IP, plus bot filtering and 
 Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &nbsp;·&nbsp; LinkedIn <a href="https://www.linkedin.com/in/mariam-shebll278">mariam-shebll278</a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=8B1E3F&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B1E3F&height=24" width="100%" alt="" />
