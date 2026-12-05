@@ -4,9 +4,7 @@
 
 <br/><br/>
 
-<a href="https://mariam899776.github.io/"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/23-pill-portfolio.png" height="34" alt="Portfolio · mariam899776.github.io" /></a>
-<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/24-pill-linkedin.png" height="34" alt="LinkedIn · mariam-shebll278" /></a>
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/25-pill-egypt.png" height="34" alt="Based in Egypt" />
+<a href="https://mariam899776.github.io/"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/23-pill-portfolio.png" height="34" alt="Portfolio · mariam899776.github.io" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mariam-shebll278"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/24-pill-linkedin.png" height="34" alt="LinkedIn · mariam-shebll278" /></a>&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/25-pill-egypt.png" height="34" alt="Based in Egypt" />
 
 </div>
 
@@ -59,9 +57,7 @@ I build full-stack applications end to end: the front end, the API behind it, th
 
 </div>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/1-icon-react.png" width="30" alt="Cinema Booking System" />&nbsp;<a href="https://github.com/Mariam899776/cinema-booking-system"><b>Cinema Booking System</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/1-icon-react.png" width="32" alt="Cinema Booking System" />&nbsp;<a href="https://github.com/Mariam899776/cinema-booking-system"><b>Cinema Booking System</b></a></p>
 
 <p align="center">
 Full-stack cinema ticketing: an interactive seat map that refuses to double-book, snack ordering, and user accounts.
@@ -69,9 +65,7 @@ Full-stack cinema ticketing: an interactive seat map that refuses to double-book
 
 <p align="center"><sub>React · FastAPI · PostgreSQL</sub></p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/7-icon-express.png" width="30" alt="Maw3id" />&nbsp;<a href="https://github.com/Mariam899776/appointment-booking-system"><b>Maw3id · Booking</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/7-icon-express.png" width="32" alt="Maw3id" />&nbsp;<a href="https://github.com/Mariam899776/appointment-booking-system"><b>Maw3id · Booking</b></a></p>
 
 <p align="center">
 Arabic-first booking for clinics and salons: book without an account, smart slot generation, a protected admin dashboard, and an Arabic booking assistant.
@@ -79,9 +73,7 @@ Arabic-first booking for clinics and salons: book without an account, smart slot
 
 <p align="center"><sub>React · Express · PostgreSQL · <a href="https://maw3id-five.vercel.app">live demo</a></sub></p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/3-icon-javascript.png" width="30" alt="AskDocs" />&nbsp;<a href="https://github.com/Mariam899776/pdf-question-answering"><b>AskDocs · PDF Q&amp;A</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/3-icon-javascript.png" width="32" alt="AskDocs" />&nbsp;<a href="https://github.com/Mariam899776/pdf-question-answering"><b>AskDocs · PDF Q&amp;A</b></a></p>
 
 <p align="center">
 Upload a PDF, ask questions, get answers with page-level citations. The retrieval engine (BM25) runs in the browser, no API key.
@@ -89,9 +81,7 @@ Upload a PDF, ask questions, get answers with page-level citations. The retrieva
 
 <p align="center"><sub>JavaScript · BM25 · <a href="https://mariam899776.github.io/pdf-question-answering/">live demo</a></sub></p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/15-icon-kubernetes.png" width="30" alt="E-commerce microservices" />&nbsp;<a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><b>E-commerce on K8s</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/15-icon-kubernetes.png" width="32" alt="E-commerce microservices" />&nbsp;<a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><b>E-commerce on K8s</b></a></p>
 
 <p align="center">
 Catalog, cart, orders and payments as four independent services, deployed on Kubernetes with ArgoCD doing the releases.
@@ -99,9 +89,7 @@ Catalog, cart, orders and payments as four independent services, deployed on Kub
 
 <p align="center"><sub>Docker · Kubernetes · ArgoCD</sub></p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/10-icon-socketdotio.png" width="30" alt="Pulse" />&nbsp;<a href="https://github.com/Mariam899776/realtime-chat-app"><b>Pulse · Chat</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/10-icon-socketdotio.png" width="32" alt="Pulse" />&nbsp;<a href="https://github.com/Mariam899776/realtime-chat-app"><b>Pulse · Chat</b></a></p>
 
 <p align="center">
 Rooms, presence and typing indicators over WebSockets, with hashed session tokens and a live admin page.
@@ -109,9 +97,7 @@ Rooms, presence and typing indicators over WebSockets, with hashed session token
 
 <p align="center"><sub>Node.js · WebSockets · SQLite</sub></p>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/9-icon-fastapi.png" width="30" alt="Trimly" />&nbsp;<a href="https://github.com/Mariam899776/url-shortener-analytics"><b>Trimly · Analytics</b></a>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/Mariam899776/Mariam899776/main/assets/9-icon-fastapi.png" width="32" alt="Trimly" />&nbsp;<a href="https://github.com/Mariam899776/url-shortener-analytics"><b>Trimly · Analytics</b></a></p>
 
 <p align="center">
 Short links with click analytics that never store an IP, plus bot filtering and layered abuse protection.
