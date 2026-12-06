@@ -46,7 +46,7 @@ I build full-stack applications end to end: the front end, the API behind it, th
   <tr>
     <td><a href="https://github.com/Mariam899776/cinema-booking-system"><b>cinema-booking-system</b></a><br/><sub>Seat map that refuses double-booking, snack ordering and accounts.</sub></td>
     <td><sub>React · FastAPI · PostgreSQL</sub></td>
-    <td align="center"><sub>-</sub></td>
+    <td align="center"><sub><a href="https://cinema-silk-two.vercel.app">demo</a></sub></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Mariam899776/appointment-booking-system"><b>appointment-booking-system</b></a><br/><sub>Arabic-first booking for clinics and salons, plus an admin dashboard.</sub></td>
@@ -71,7 +71,7 @@ I build full-stack applications end to end: the front end, the API behind it, th
   <tr>
     <td><a href="https://github.com/Mariam899776/url-shortener-analytics"><b>url-shortener-analytics</b></a><br/><sub>Short links with click analytics that never store an IP.</sub></td>
     <td><sub>FastAPI · PostgreSQL</sub></td>
-    <td align="center"><sub>-</sub></td>
+    <td align="center"><sub><a href="https://url-shortener-analytics-dx9i.vercel.app">demo</a></sub></td>
   </tr>
 </table>
 
