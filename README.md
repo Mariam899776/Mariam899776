@@ -44,32 +44,32 @@ I build full-stack applications end to end: the front end, the API behind it, th
     <th align="center" width="15%">Demo</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/cinema-booking-system"><b>Cinema Booking System</b></a><br/><sub>Seat map that refuses double-booking, snack ordering and accounts.</sub></td>
+    <td><a href="https://github.com/Mariam899776/cinema-booking-system"><b>cinema-booking-system</b></a><br/><sub>Seat map that refuses double-booking, snack ordering and accounts.</sub></td>
     <td><sub>React · FastAPI · PostgreSQL</sub></td>
     <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/appointment-booking-system"><b>Maw3id · Booking</b></a><br/><sub>Arabic-first booking for clinics and salons, plus an admin dashboard.</sub></td>
+    <td><a href="https://github.com/Mariam899776/appointment-booking-system"><b>appointment-booking-system</b></a><br/><sub>Arabic-first booking for clinics and salons, plus an admin dashboard.</sub></td>
     <td><sub>React · Express · PostgreSQL</sub></td>
     <td align="center"><sub><a href="https://maw3id-five.vercel.app">demo</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/pdf-question-answering"><b>AskDocs · PDF Q&amp;A</b></a><br/><sub>Ask a PDF questions, answers cited by page. BM25 runs in the browser.</sub></td>
+    <td><a href="https://github.com/Mariam899776/pdf-question-answering"><b>pdf-question-answering</b></a><br/><sub>Ask a PDF questions, answers cited by page. BM25 runs in the browser.</sub></td>
     <td><sub>JavaScript · BM25</sub></td>
     <td align="center"><sub><a href="https://mariam899776.github.io/pdf-question-answering/">demo</a></sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><b>E-commerce on K8s</b></a><br/><sub>Catalog, cart, orders and payments as four services, released by ArgoCD.</sub></td>
+    <td><a href="https://github.com/Mariam899776/ecommerce-microservices-kubernetes"><b>ecommerce-microservices-kubernetes</b></a><br/><sub>Catalog, cart, orders and payments as four services, released by ArgoCD.</sub></td>
     <td><sub>Docker · Kubernetes · ArgoCD</sub></td>
     <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/realtime-chat-app"><b>Pulse · Chat</b></a><br/><sub>Rooms, presence and typing over WebSockets, with a live admin page.</sub></td>
+    <td><a href="https://github.com/Mariam899776/realtime-chat-app"><b>realtime-chat-app</b></a><br/><sub>Rooms, presence and typing over WebSockets, with a live admin page.</sub></td>
     <td><sub>Node.js · WebSockets · SQLite</sub></td>
     <td align="center"><sub>-</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mariam899776/url-shortener-analytics"><b>Trimly · Analytics</b></a><br/><sub>Short links with click analytics that never store an IP.</sub></td>
+    <td><a href="https://github.com/Mariam899776/url-shortener-analytics"><b>url-shortener-analytics</b></a><br/><sub>Short links with click analytics that never store an IP.</sub></td>
     <td><sub>FastAPI · PostgreSQL</sub></td>
     <td align="center"><sub>-</sub></td>
   </tr>
