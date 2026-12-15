@@ -73,6 +73,21 @@ I build full-stack applications end to end: the front end, the API behind it, th
     <td><sub>FastAPI · PostgreSQL</sub></td>
     <td align="center"><sub><a href="https://url-shortener-analytics-dx9i.vercel.app">demo</a></sub></td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/styleva-store"><b>styleva-store</b></a><br/><sub>Fashion store: storefront, admin studio, orders and stock, prices recomputed in SQL.</sub></td>
+    <td><sub>React · Express · Supabase</sub></td>
+    <td align="center"><sub><a href="https://styleva-orcin.vercel.app">demo</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/multiplayer-quiz-game"><b>multiplayer-quiz-game</b></a><br/><sub>Live quiz rooms and a cars mini game, with an admin question bank.</sub></td>
+    <td><sub>Flutter · Node.js · SQLite</sub></td>
+    <td align="center"><sub><a href="https://quiz-duel-production.up.railway.app">demo</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/arabic-bot-eval"><b>arabic-bot-eval</b></a><br/><sub>100-case Arabic chatbot evaluation kit with a client-ready report.</sub></td>
+    <td><sub>Python · pytest</sub></td>
+    <td align="center"><sub><a href="https://arabic-bot-eval.vercel.app">demo</a></sub></td>
+  </tr>
 </table>
 
 </div>
@@ -105,4 +120,3 @@ I chose the idea, wrote the requirements and decided what shipped.
 An AI assistant wrote a large part of the code with me, including most of the first drafts.
 I reviewed every file, ran the app and the tests, and fixed what broke.
 When something did not match what I wanted, I changed it or had it redone.
-The limits above are things I ran into while testing, not guesses.
