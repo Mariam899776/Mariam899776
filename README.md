@@ -98,3 +98,11 @@ Portfolio <a href="https://mariam899776.github.io/">mariam899776.github.io</a> &
 <sub><a href="https://mariam899776.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mariam-shebll278">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Mariam899776/Mariam899776/blob/main/assets/10-Mariam_Shebl_CV.pdf">CV</a></sub>
 
 </div>
+
+## How this was built
+
+I chose the idea, wrote the requirements and decided what shipped.
+An AI assistant wrote a large part of the code with me, including most of the first drafts.
+I reviewed every file, ran the app and the tests, and fixed what broke.
+When something did not match what I wanted, I changed it or had it redone.
+The limits above are things I ran into while testing, not guesses.
