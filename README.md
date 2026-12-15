@@ -44,6 +44,11 @@ I build full-stack applications end to end: the front end, the API behind it, th
     <th align="center" width="15%">Demo</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/Mariam899776/realtime-collab-editor"><b>realtime-collab-editor</b></a><br/><sub>Two people typing in one document at once, merged by a CRDT written from scratch.</sub></td>
+    <td><sub>JavaScript · Node.js · WebSockets · CRDT</sub></td>
+    <td align="center"><sub><a href="https://realtime-collab-editor-one.vercel.app">demo</a></sub></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Mariam899776/cinema-booking-system"><b>cinema-booking-system</b></a><br/><sub>Seat map that refuses double-booking, snack ordering and accounts.</sub></td>
     <td><sub>React · FastAPI · PostgreSQL</sub></td>
     <td align="center"><sub><a href="https://cinema-silk-two.vercel.app">demo</a></sub></td>
