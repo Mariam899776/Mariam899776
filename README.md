@@ -93,6 +93,26 @@ I build full-stack applications end to end: the front end, the API behind it, th
     <td><sub>Python · pytest</sub></td>
     <td align="center"><sub><a href="https://arabic-bot-eval.vercel.app">demo</a></sub></td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/clinic-booking-system"><b>clinic-booking-system</b></a><br/><sub>Clinic appointments in Arabic: free slots, admin dashboard, email reminders, no double-booking.</sub></td>
+    <td><sub>Node.js · Express · SQLite</sub></td>
+    <td align="center"><sub><a href="https://clinic-booking-system-ruddy.vercel.app">demo</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/restaurant-ai-chatbot"><b>restaurant-ai-chatbot</b></a><br/><sub>Restaurant assistant that answers from the owner’s own menu and hours, with a dashboard.</sub></td>
+    <td><sub>React · Node.js · SQLite</sub></td>
+    <td align="center"><sub><a href="https://restaurant-ai-chatbot-six.vercel.app">demo</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/expense-tracker"><b>expense-tracker</b></a><br/><sub>Income, budgets and category charts, with a real Excel export rather than a CSV.</sub></td>
+    <td><sub>Node.js · SQLite</sub></td>
+    <td align="center"><sub><a href="https://expense-tracker-eight-liart-71.vercel.app">demo</a></sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mariam899776/sushi-lovers"><b>sushi-lovers</b></a><br/><sub>Japanese restaurant site with real ordering, accounts, order tracking and a staff dashboard.</sub></td>
+    <td><sub>React · Vite · Supabase</sub></td>
+    <td align="center"><sub><a href="https://mariam899776.github.io/sushi-lovers/">demo</a></sub></td>
+  </tr>
 </table>
 
 </div>
